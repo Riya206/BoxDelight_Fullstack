@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Frontend build output
+dist/
+build/
+
+# Java/Maven build output
+target/
+
+# Logs
+*.log
+backend-start*.log
+backend-stdout.log
+backend-stderr.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# IDE / OS files
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+.metadata/
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.zip

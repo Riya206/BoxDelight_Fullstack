@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f8f6f2;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: white;
+}
+
+.logo {
+  color: #c89b5e;
+  font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+  background: linear-gradient(to right, #d4a373, #b08968);
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px;
+}
+
+/* Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 15px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 200px;
+  background: white;
+  height: 100vh;
+  padding: 20px;
+}
